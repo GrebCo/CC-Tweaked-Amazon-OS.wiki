@@ -1,7 +1,7 @@
 
-CC-Tweaked WebServer Setup Guide
+# CC-Tweaked WebServer Setup Guide
 
-📦 Installation
+## 📦 Installation
 
 To install the webserver, open your terminal and run:
 
@@ -14,6 +14,8 @@ Then run the installer:
 ```lua
 install
 ```
+
+Upon installation you should see Demo.txt, webServer.lua, and startup.lua
 
 ## 🛠 Configuration
 

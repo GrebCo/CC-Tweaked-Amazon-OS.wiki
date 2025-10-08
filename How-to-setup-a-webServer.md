@@ -1,7 +1,7 @@
 
 # CC-Tweaked WebServer Setup Guide
 
-## 📦 Installation
+## Installation
 
 To install the webserver, open your terminal and run:
 
@@ -27,7 +27,7 @@ After installation:
 
 If you're only serving static pages, you're done after this step. Ensure that the Minimark file for the website is labeled as websitename.txt (ie google.txt, or news.txt)
 
-## 🌐 DNS Registration
+## DNS Registration
 
 To complete setup, contact one of the DNS admins:
 
@@ -41,7 +41,7 @@ Provide the following:
 
 We’ll create a DNS entry linking your hostname to your computer.
 
-## 🔁 Auto-Start
+## Auto-Start
 
 The webserver is set to auto-start by default and will run on reboot.
 

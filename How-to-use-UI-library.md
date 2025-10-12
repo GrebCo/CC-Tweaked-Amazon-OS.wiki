@@ -44,7 +44,7 @@ ui.init(context)
 <h2 data-start="1264" data-end="1283">Scene Management</h2>
 <p data-start="1285" data-end="1391">Each <strong data-start="1290" data-end="1299">scene</strong> is a separate page or screen in your program — for example, a main menu or settings screen.</p>
 <h3 data-start="1393" data-end="1415">Create a New Scene</h3>
-<pre class="overflow-visible!" data-start="1417" data-end="1720"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-lua"><span><span>ui.newScene(</span><span><span class="hljs-string">"MainMenu"</span></span><span>)
+<pre class="overflow-visible!" data-start="1417" data-end="1720"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-lua"><span><span>ui.setScene(</span><span><span class="hljs-string">"MainMenu"</span></span><span>)
 
 ui.label({
   text = </span><span><span class="hljs-string">"Welcome!"</span></span><span>,
@@ -163,7 +163,7 @@ run()
 ui.init(context)
 
 </span><span><span class="hljs-comment">-- Scene: Main Menu</span></span><span>
-ui.newScene(</span><span><span class="hljs-string">"MainMenu"</span></span><span>)
+ui.setScene(</span><span><span class="hljs-string">"MainMenu"</span></span><span>)
 
 ui.label({
   text = </span><span><span class="hljs-string">"Hello World!"</span></span><span>,
@@ -183,7 +183,7 @@ ui.button({
 })
 
 </span><span><span class="hljs-comment">-- Scene: Popup</span></span><span>
-ui.newScene(</span><span><span class="hljs-string">"Popup"</span></span><span>)
+ui.setScene(</span><span><span class="hljs-string">"Popup"</span></span><span>)
 
 ui.rectangle({
   width = </span><span><span class="hljs-number">20</span></span><span>,
